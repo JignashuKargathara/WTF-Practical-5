@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Event Registration</title>
+    <link rel="stylesheet" href="5_sp3.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>ABC Events</h2>
+        <h3>Online Event Registration Form</h3>
+
+        <form id="eventForm">
+
+            <h4>Participant Details</h4>
+
+            <label>Participant Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name"
+                   maxlength="50" required>
+
+            <label>Email Address:</label>
+            <input type="email" id="email"
+                   placeholder="Enter email address" required>
+
+            <label>Mobile Number:</label>
+            <input type="tel" id="mobile"
+                   placeholder="Enter 10 digit mobile number"
+                   maxlength="10" required>
+
+            <label>Age:</label>
+            <input type="number" id="age"
+                   min="16" max="100" required>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+
+            <h4>Event Details</h4>
+
+            <label>Select Event:</label>
+            <select id="event" required>
+                <option value="">Select Event</option>
+                <option>Technical Workshop</option>
+                <option>Music Concert</option>
+                <option>Sports Event</option>
+                <option>Dance Competition</option>
+                <option>Annual Festival</option>
+            </select>
+
+            <label>Event Date:</label>
+            <input type="date" id="date"
+                   min="2026-11-23" required>
+
+            <label>Number of Tickets:</label>
+            <input type="number" id="tickets"
+                   min="1" max="5" required>
+
+            <h4>Payment Details</h4>
+
+            <label>Payment Method:</label>
+            <select id="payment" required>
+                <option value="">Select Payment Method</option>
+                <option>UPI</option>
+                <option>Debit Card</option>
+                <option>Credit Card</option>
+                <option>Net Banking</option>
+            </select>
+
+            <label>Transaction ID:</label>
+            <input type="text" id="transaction"
+                   placeholder="Enter transaction ID" required>
+
+            <label>
+                <input type="checkbox" id="terms">
+                I agree to the terms and conditions.
+            </label>
+
+            <button type="submit">Register Now</button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+    <script src="5_sp3.js"></script>
+
+</body>
+</html>
